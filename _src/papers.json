@@ -1,0 +1,385 @@
+{
+  "s3": "https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/40/",
+  "themes": [
+    { "id": "policy",  "name": "Trade policy" },
+    { "id": "labor",   "name": "Trade, labor market dynamics, migration and factor mobility" },
+    { "id": "spatial", "name": "Spatial and regional effects of trade" },
+    { "id": "firms",   "name": "Organizations and trade" },
+    { "id": "growth",  "name": "Trade, distortions and growth" }
+  ],
+  "papers": [
+
+    { "slug": "tariffs-and-trade-deficits", "theme": "policy", "year": 2025,
+      "title": "Tariffs and Trade Deficits",
+      "authors": ["Lorenzo Caliendo", "Samuel Kortum", "Fernando Parro"],
+      "with": "Samuel Kortum and Fernando Parro",
+      "status": "Revise and resubmit, <em>American Economic Review</em>",
+      "date": "2025/07",
+      "pdf": "LOCAL/tariffs-and-trade-deficits.pdf",
+      "abstract": "We develop a dynamic multi-country Ricardian trade model with aggregate uncertainty, where trade imbalances emerge as countries exchange goods and assets. We introduce a method for computing counterfactuals in this setting, which doesn’t require specifying the stochastic process of shocks or solving for asset prices. Applying the model to tariff shocks, we quantify their effects on prices, income, spending, and trade imbalances. We find that higher U.S. tariffs reduce the U.S. trade deficit through general equilibrium adjustments, but raise domestic prices and lower real consumption. Our findings highlight that movements in trade imbalances are shaped by the structure of global trade and finance, and that attempts to influence external balances through changes in trade barriers carry significant implications for real economic outcomes.",
+      "versions": [
+        { "date": "July 2025", "text": "NBER Working Paper 34003", "url": "https://www.nber.org/papers/w34003" },
+        { "date": "August 2025", "text": "Cowles Foundation Discussion Paper 2448R1", "url": "https://cowles.yale.edu/sites/default/files/2025-09/d2448r1.pdf" }
+      ] },
+
+    { "slug": "reciprocity-and-the-china-shock", "theme": "policy", "also": ["labor"], "year": 2024,
+      "title": "Reciprocity and the China Shock",
+      "authors": ["Chad P. Bown", "Lorenzo Caliendo", "Fernando Parro", "Robert W. Staiger", "Alan O. Sykes"],
+      "with": "Chad P. Bown, Fernando Parro, Robert W. Staiger and Alan O. Sykes",
+      "status": "Working paper, August 2024",
+      "date": "2024/08",
+      "pdf": "LOCAL/reciprocity-and-the-china-shock.pdf",
+      "abstract": "We formalize the GATT/WTO principle of reciprocity in workhorse quantitative trade models, characterizing reciprocal tariff cuts that hold terms of trade fixed and investigating their labor-market impacts. We provide closed-form expressions mapping reciprocal tariff cuts to labor market dislocation. We demonstrate that a country’s own tariff liberalization is a sufficient statistic for the labor-market adjustments it can expect from tariff negotiations that satisfy reciprocity. Applying our theoretical results to China’s 2001 WTO accession, we find that China’s tariff reductions exceeded reciprocity norms, increasing real incomes but amplifying the manufacturing employment dislocation — the China Shock — in the United States and globally.",
+      "versions": [
+        { "date": "August 2024", "text": "NBER Working Paper 32835", "url": "https://www.nber.org/papers/w32835" }
+      ] },
+
+    { "slug": "voluntary-emission-restraints", "theme": "policy", "year": 2024,
+      "title": "Voluntary Emission Restraints in Developing Economies: The Role of Trade Policy",
+      "authors": ["Lorenzo Caliendo", "Marcelo Dolabella", "Mauricio Moreira", "Matthew Murillo", "Fernando Parro"],
+      "with": "Marcelo Dolabella, Mauricio Moreira, Matthew Murillo and Fernando Parro",
+      "status": "Working paper, May 2024",
+      "date": "2024/05",
+      "pdf": "LOCAL/voluntary-emission-restraints.pdf",
+      "abstract": "We study the role of trade policy in one of the most pressing climate policy challenges that developing countries face: meeting voluntary emission restraints (VERs). To do so, we develop a general equilibrium trade model that extends Caliendo and Parro (2015) in three dimensions. First, we model extractive sectors that feature a continuum of producers with heterogeneous productivity, demanding labor, dirty natural resources, and intermediate goods from all industries. Second, we consider that production generates different amounts of emissions across sectors and countries, and households experience disutility from carbon emissions, modeled as a pure externality as in Shapiro (2021). Third, we model a general set of taxes along the value chain — on production, intermediate and final consumption, and on labor — which allows for different options of carbon taxes and tariffs that impact emissions and other outcomes in general equilibrium. In our quantitative analysis, we focus on two groups of policies: those that are in the traditional realm of trade policy, related to tariff reform and potential emission biases; and those that combine a Pigouvian carbon tax with border adjustments. Our main findings point to a nuanced role of trade policy as a climate policy in developing economies. Although it is effective in mitigating emission leakages, such leakages are small in magnitude, and border adjustment tariffs have collateral effects in terms of trade declines, and in many countries, welfare losses. These findings contrast with the implications of climate policy in large economies, where emission leakages are much more significant and the impact on trade less costly. Our main results also indicate that carbon taxes and tariffs will not be enough for most developing countries to meet their net-zero emission targets dictated by the VERs.",
+      "versions": [
+        { "date": "May 2024", "text": "NBER Working Paper 32459", "url": "https://www.nber.org/papers/w32459" }
+      ] },
+
+    { "slug": "small-open-economy-product-differentiation", "theme": "policy", "year": 2024,
+      "title": "Foundation of the Small Open Economy Model with Product Differentiation",
+      "authors": ["Lorenzo Caliendo", "Robert C. Feenstra"],
+      "with": "Robert C. Feenstra",
+      "status": "<em>Journal of International Economics</em> 150, 2024",
+      "journal": "Journal of International Economics", "volume": "150", "date": "2024",
+      "pdf": "LOCAL/small-open-economy-product-differentiation.pdf",
+      "absFrom": "working_papers/foundations_of_a_small_open_economy.html",
+      "bib": "citations/cf2022.bib.zip",
+      "versions": [
+        { "date": "2022", "text": "NBER Working Paper 30223", "url": "https://www.nber.org/papers/w30223" }
+      ] },
+
+    { "slug": "lessons-us-china-trade-relations", "theme": "policy", "also": ["labor"], "year": 2023,
+      "title": "Lessons from US–China Trade Relations",
+      "authors": ["Lorenzo Caliendo", "Fernando Parro"],
+      "with": "Fernando Parro",
+      "status": "<em>Annual Review of Economics</em> 15, 2023, 513–547",
+      "journal": "Annual Review of Economics", "volume": "15", "pages": "513-547", "date": "2023",
+      "pdf": "LOCAL/lessons-us-china-trade-relations.pdf",
+      "absFrom": "published_and_forthcoming/lessons_from_us_chine_trade_relations.html",
+      "bib": "citations/cp2022.bib.zip",
+      "versions": [
+        { "date": "2022", "text": "NBER Working Paper 30335", "url": "https://www.nber.org/papers/w30335" }
+      ] },
+
+    { "slug": "second-best-low-optimal-tariffs", "theme": "policy", "year": 2023,
+      "title": "A Second-best Argument for Low Optimal Tariffs on Intermediate Inputs",
+      "authors": ["Lorenzo Caliendo", "Robert C. Feenstra", "John Romalis", "Alan M. Taylor"],
+      "with": "Robert C. Feenstra, John Romalis and Alan M. Taylor",
+      "status": "<em>Journal of International Economics</em> 145, 2023",
+      "journal": "Journal of International Economics", "volume": "145", "date": "2023",
+      "pdf": "LOCAL/second-best-low-optimal-tariffs.pdf",
+      "absFrom": "working_papers/a_second_best_argument_for_low_optimal_tariffs.html",
+      "bib": "citations/cfrt2021.bib.zip",
+      "versions": [
+        { "date": "January 2021", "text": "circulated as “A Second-best Argument for Low Optimal Tariffs”, NBER Working Paper 28380", "url": "https://www.nber.org/papers/w28380" },
+        { "date": "January 2021", "text": "CEPR Discussion Paper 15697" }
+      ] },
+
+    { "slug": "tariff-reductions-heterogeneous-firms-welfare", "theme": "policy", "also": ["firms"], "year": 2023,
+      "title": "Tariff Reductions, Heterogeneous Firms, and Welfare: Theory and Evidence for 1990–2010",
+      "authors": ["Lorenzo Caliendo", "Robert C. Feenstra", "John Romalis", "Alan M. Taylor"],
+      "with": "Robert C. Feenstra, John Romalis and Alan M. Taylor",
+      "status": "<em>IMF Economic Review</em> 71(4), 2023, 817–851",
+      "journal": "IMF Economic Review", "volume": "71", "issue": "4", "pages": "817-851", "date": "2023",
+      "pdf": "LOCAL/tariff-reductions-heterogeneous-firms-welfare.pdf",
+      "absFrom": "working_papers/tariff_reductions_entry_and_welfare.html",
+      "bib": "citations/cfrt2017.bib.zip",
+      "versions": [
+        { "date": "December 2015", "text": "circulated as “Tariff Reductions, Entry, and Welfare: Theory and Evidence for the Last Two Decades”, NBER Working Paper 21768, revised April 2017", "url": "https://www.nber.org/papers/w21768" },
+        { "date": "2015", "text": "CEPR Discussion Paper 10962" },
+        { "date": "November 2022", "text": "final version, under the present title", "url": "LOCAL/tariff-reductions-heterogeneous-firms-welfare.pdf" },
+        { "date": "2023", "text": "<em>IMF Economic Review</em> 71(4), 817–851", "url": "https://link.springer.com/article/10.1057/s41308-022-00194-4" }
+      ],
+      "extras": [
+        { "label": "Version 1, with results on revenue versus cost-shifter tariffs and a symmetric two-country model", "url": "LOCAL/tariff-reductions-version-1.pdf" }
+      ] },
+
+    { "slug": "trade-policy", "theme": "policy", "year": 2022,
+      "title": "Trade Policy",
+      "authors": ["Lorenzo Caliendo", "Fernando Parro"],
+      "with": "Fernando Parro",
+      "status": "<em>Handbook of International Economics</em>, Volume 5, 2022, 219–295",
+      "journal": "Handbook of International Economics", "volume": "5", "pages": "219-295", "date": "2022",
+      "pdf": "LOCAL/trade-policy.pdf",
+      "absFrom": "published_and_forthcoming/trade_policy.html",
+      "bib": "citations/cp2021.bib.zip",
+      "versions": [
+        { "date": "July 2021", "text": "NBER Working Paper 29051, revised September 2021", "url": "https://www.nber.org/papers/w29051" }
+      ],
+      "extras": [
+        { "label": "Publisher page", "url": "https://www.sciencedirect.com/science/chapter/handbook/pii/S1573440422000041" }
+      ] },
+
+    { "slug": "estimates-trade-welfare-effects-nafta", "theme": "policy", "year": 2015,
+      "title": "Estimates of the Trade and Welfare Effects of NAFTA",
+      "authors": ["Lorenzo Caliendo", "Fernando Parro"],
+      "with": "Fernando Parro",
+      "status": "<em>The Review of Economic Studies</em> 82(1), 2015, 1–44",
+      "journal": "Review of Economic Studies", "volume": "82", "issue": "1", "pages": "1-44", "date": "2015",
+      "pdf": "LOCAL/estimates-trade-welfare-effects-nafta.pdf",
+      "absFrom": "published_and_forthcoming/estimates_of_the_trade_and_welfare_effects_of_nafta.html",
+      "bib": "citations/cp2015.bib.zip",
+      "versions": [
+        { "date": "8 July 2009", "text": "circulated as “Gains from Trade: A Model for Counterfactual Trade Policy Analysis”, University of Chicago. Presented at the Jornadas Anuales de Economía and archived by the Banco Central del Uruguay. Contains the MERCOSUR application and an ex ante evaluation of NAFTA", "url": "https://www.bcu.gub.uy/Comunicaciones/Jornadas%20de%20Economa/iees03j3071009.pdf" },
+        { "date": "November 2009", "text": "first draft under the present title" },
+        { "date": "2010", "text": "included in <em>Essays on International Trade, Macroeconomics and Development</em>, PhD dissertation, University of Chicago", "url": "https://www.proquest.com/docview/594646565" },
+        { "date": "2012", "text": "NBER Working Paper 18508", "url": "https://www.nber.org/papers/w18508" },
+        { "date": "2015", "text": "<em>The Review of Economic Studies</em> 82(1), 1–44" }
+      ],
+      "extras": [
+        { "label": "Replication: data and codes, with a readme describing every file", "url": "LOCAL/nafta-replication.zip" }
+      ],
+      "media": [
+        { "t": "Washington Post", "u": "https://www.washingtonpost.com/news/wonk/wp/2012/11/12/study-nafta-raised-pay-here-and-abroad/" },
+        { "t": "Bloomberg", "u": "https://www.bloomberg.com/view/articles/2016-12-07/mexico-and-china-are-very-different-trading-partners" },
+        { "t": "PolitiFact", "u": "http://www.politifact.com/truth-o-meter/statements/2016/mar/07/bernie-s/sanders-overshoots-nafta-job-losses/" },
+        { "t": "Los Angeles Times", "u": "http://www.latimes.com/business/hiltzik/la-fi-hiltzik-nafta-politics-20170130-story.html" },
+        { "t": "Star Tribune", "u": "http://www.startribune.com/counterpoint-understanding-nafta-s-most-valuable-lessons/286026541/" },
+        { "t": "The Huffington Post", "u": "http://www.huffingtonpost.com/2012/11/12/nafta-wages-pay-united-states-mexico-canada_n_2118378.html" },
+        { "t": "TD Economics", "u": "https://www.td.com/document/PDF/economics/special/Nafta2016.pdf" },
+        { "t": "Journalist’s Resource", "u": "https://journalistsresource.org/studies/international/globalization/nafta-jobs-wages-reviewing-research" }
+      ] },
+
+    { "slug": "changing-partners-mercosur", "theme": "policy", "year": 2010,
+      "title": "Changing Partners on a Trading Bloc: The MERCOSUR Case",
+      "authors": ["Lorenzo Caliendo", "Fernando Parro"],
+      "with": "Fernando Parro",
+      "status": "In H. Beladi and E. K. Choi (eds.), <em>New Developments in Computable General Equilibrium Analysis for Trade Policy</em>, Frontiers of Economics and Globalization 7, Emerald, 2010, 41–60",
+      "journal": "Frontiers of Economics and Globalization", "volume": "7", "pages": "41-60", "date": "2010",
+      "pdf": "LOCAL/changing-partners-mercosur.pdf",
+      "absFrom": "published_and_forthcoming/changing_partners_on_a_trading_block.html",
+      "bib": "citations/cp2010.bib.zip",
+      "versions": [
+        { "date": "8 July 2009", "text": "circulated as “Gains from Trade: A Model for Counterfactual Trade Policy Analysis”, University of Chicago. Presented at the Jornadas Anuales de Economía and archived by the Banco Central del Uruguay", "url": "https://www.bcu.gub.uy/Comunicaciones/Jornadas%20de%20Economa/iees03j3071009.pdf" },
+        { "date": "2010", "text": "Emerald Group Publishing" }
+      ],
+      "extras": [
+        { "label": "Publisher page", "url": "https://www.emerald.com/insight/content/doi/10.1108/S1574-8715(2010)0000007006/full/html" }
+      ] },
+
+    { "slug": "trade-and-labor-market-dynamics", "theme": "labor", "also": ["policy", "spatial"], "year": 2019,
+      "title": "Trade and Labor Market Dynamics: General Equilibrium Analysis of the China Trade Shock",
+      "authors": ["Lorenzo Caliendo", "Maximiliano Dvorkin", "Fernando Parro"],
+      "with": "Maximiliano Dvorkin and Fernando Parro",
+      "status": "<em>Econometrica</em> 87(3), 2019, 741–835",
+      "journal": "Econometrica", "volume": "87", "issue": "3", "pages": "741-835", "date": "2019",
+      "pdf": "LOCAL/trade-and-labor-market-dynamics.pdf",
+      "absFrom": "published_and_forthcoming/trade_and_labor_market_dynamics.html",
+      "bib": "citations/cdp2019.bib.zip",
+      "versions": [
+        { "date": "May 2015", "text": "circulated as “The Impact of Trade on Labor Market Dynamics”, NBER Working Paper 21149", "url": "https://www.nber.org/papers/w21149" },
+        { "date": "2015", "text": "Federal Reserve Bank of St. Louis Working Paper 2015-9" },
+        { "date": "2016", "text": "RIETI Discussion Paper 16050" },
+        { "date": "2019", "text": "<em>Econometrica</em> 87(3), 741–835" }
+      ],
+      "extras": [
+        { "label": "Replication package: data and codes", "url": "https://www.econometricsociety.org/publications/econometrica/browse/supplemental-materials/2019/05/01/trade-and-labor-market-dynamics-general-equilibrium-analysis" },
+        { "label": "Supplementary material", "url": "LOCAL/trade-and-labor-market-dynamics-supplement.pdf" },
+        { "label": "Four-sector example, codes", "url": "LOCAL/trade-and-labor-market-dynamics-four-sector-example.zip" }
+      ] },
+
+    { "slug": "trade-policy-industrial-and-labor-location", "theme": "labor", "also": ["policy", "spatial"], "year": 2020,
+      "title": "The Quantitative Effects of Trade Policy on Industrial and Labor Location",
+      "authors": ["Lorenzo Caliendo", "Fernando Parro"],
+      "with": "Fernando Parro",
+      "status": "Working paper, November 2020",
+      "date": "2020/11",
+      "pdf": "LOCAL/trade-policy-industrial-and-labor-location.pdf",
+      "absFrom": "working_papers/the_quantitative_effects_of_trade_policy_on_industrial_and_labor_location.html",
+      "bib": "citations/cp2020.bib.zip",
+      "versions": [
+        { "date": "2019", "text": "circulated as “The Quantitative Effects of Trade Policy on Industry and Labor Locations”, Society for Economic Dynamics Meeting Papers 1575" },
+        { "date": "November 2020", "text": "current version", "url": "LOCAL/trade-policy-industrial-and-labor-location.pdf" }
+      ] },
+
+    { "slug": "mechanics-of-spatial-growth", "theme": "spatial", "also": ["growth"], "year": 2022,
+      "title": "Mechanics of Spatial Growth",
+      "authors": ["Sheng Cai", "Lorenzo Caliendo", "Fernando Parro", "Wei Xiang"],
+      "with": "Sheng Cai, Fernando Parro and Wei Xiang",
+      "status": "Working paper, revised January 2025",
+      "date": "2022/10",
+      "pdf": "LOCAL/mechanics-of-spatial-growth.pdf",
+      "absFrom": "working_papers/mechanics_of_spatial_growth.html",
+      "bib": "citations/ccpx2022.bib.zip",
+      "versions": [
+        { "date": "October 2022", "text": "NBER Working Paper 30579", "url": "https://www.nber.org/papers/w30579" },
+        { "date": "January 2025", "text": "current version", "url": "LOCAL/mechanics-of-spatial-growth.pdf" }
+      ] },
+
+    { "slug": "regional-and-sectoral-productivity-changes", "theme": "spatial", "year": 2018,
+      "title": "The Impact of Regional and Sectoral Productivity Changes on the U.S. Economy",
+      "authors": ["Lorenzo Caliendo", "Fernando Parro", "Esteban Rossi-Hansberg", "Pierre-Daniel Sarte"],
+      "with": "Fernando Parro, Esteban Rossi-Hansberg and Pierre-Daniel Sarte",
+      "status": "<em>The Review of Economic Studies</em> 85(4), 2018, 2042–2096",
+      "journal": "Review of Economic Studies", "volume": "85", "issue": "4", "pages": "2042-2096", "date": "2018",
+      "pdf": "LOCAL/regional-and-sectoral-productivity-changes.pdf",
+      "absFrom": "published_and_forthcoming/the_impact_of_regional_and_sectoral_productivity_changes_on_the_us_economy.html",
+      "bib": "citations/cprs2018.bib.zip",
+      "versions": [
+        { "date": "2013", "text": "Federal Reserve Bank of Richmond Working Paper 13-14", "url": "https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/working_papers/2013/pdf/wp13-14r.pdf" },
+        { "date": "2014", "text": "NBER Working Paper 20168", "url": "https://www.nber.org/papers/w20168" },
+        { "date": "2014", "text": "Federal Reserve Board International Finance Discussion Paper 1119" },
+        { "date": "2014", "text": "CEPR Discussion Paper 10046" },
+        { "date": "2018", "text": "<em>The Review of Economic Studies</em> 85(4), 2042–2096" }
+      ],
+      "extras": [
+        { "label": "Replication files: data and Matlab code", "url": "https://www.dropbox.com/s/59lw75mou38c640/CPRHS%20replication%20files.zip?raw=1" },
+        { "label": "Supplementary notes", "url": "LOCAL/regional-and-sectoral-supplementary-notes.pdf" },
+        { "label": "Slides", "url": "LOCAL/regional-and-sectoral-slides.pdf" }
+      ] },
+
+    { "slug": "refugee-crisis-labor-supply-capital", "theme": "labor", "year": 2023,
+      "title": "Labor Supply Shocks and Capital Accumulation: The Short- and Long-Run Effects of the Refugee Crisis in Europe",
+      "authors": ["Lorenzo Caliendo", "Luca David Opromolla", "Fernando Parro", "Alessandro Sforza"],
+      "with": "Luca David Opromolla, Fernando Parro and Alessandro Sforza",
+      "status": "<em>AEA Papers and Proceedings</em> 113, 2023, 577–584",
+      "journal": "AEA Papers and Proceedings", "volume": "113", "pages": "577-584", "date": "2023",
+      "pdf": "https://www.nber.org/papers/w30879",
+      "abstract": "European countries experienced a large increase in labor supply due to the influx of Ukrainian refugees after the 2022 Russia invasion. We study its dynamic effects in a spatial model with forward-looking households of different skills, trade, and endogenous capital accumulation. We find that real GDP increases in Europe in the long term, with large distributional effects across countries and skill groups. In the short run, an increase in the supply of labor strains the use of capital structures that takes time to build. Over time, countries that build capital structures increase output, resulting in potential long run benefits.",
+      "versions": [
+        { "date": "2023", "text": "NBER Working Paper 30879", "url": "https://www.nber.org/papers/w30879" },
+        { "date": "2023", "text": "CESifo Working Paper 10236" },
+        { "date": "2023", "text": "CEPR Discussion Paper 17854" }
+      ],
+      "extras": [
+        { "label": "Replication package", "url": "https://www.openicpsr.org/openicpsr/project/191702/view" }
+      ] },
+
+    { "slug": "goods-and-factor-market-integration", "theme": "labor", "also": ["policy"], "year": 2021,
+      "title": "Goods and Factor Market Integration: A Quantitative Assessment of the EU Enlargement",
+      "authors": ["Lorenzo Caliendo", "Luca David Opromolla", "Fernando Parro", "Alessandro Sforza"],
+      "with": "Luca David Opromolla, Fernando Parro and Alessandro Sforza",
+      "status": "<em>Journal of Political Economy</em> 129(12), 2021, 3491–3545",
+      "journal": "Journal of Political Economy", "volume": "129", "issue": "12", "pages": "3491-3545", "date": "2021",
+      "pdf": "LOCAL/goods-and-factor-market-integration.pdf",
+      "absFrom": "published_and_forthcoming/good_and_factor_market_integration.html",
+      "bib": "citations/cops2020.bib.zip",
+      "versions": [
+        { "date": "2017", "text": "NBER Working Paper 23695", "url": "https://www.nber.org/papers/w23695" },
+        { "date": "2017", "text": "CEPR Discussion Paper 12213" },
+        { "date": "2017", "text": "CEP Discussion Paper 1494, London School of Economics" },
+        { "date": "2017", "text": "CESifo Working Paper 6600" },
+        { "date": "2017", "text": "Banco de Portugal Working Paper 2017-17" },
+        { "date": "2021", "text": "<em>Journal of Political Economy</em> 129(12), 3491–3545" }
+      ] },
+
+    { "slug": "productivity-and-organization-portuguese-firms", "theme": "firms", "year": 2020,
+      "title": "Productivity and Organization in Portuguese Firms",
+      "authors": ["Lorenzo Caliendo", "Giordano Mion", "Luca David Opromolla", "Esteban Rossi-Hansberg"],
+      "with": "Giordano Mion, Luca David Opromolla and Esteban Rossi-Hansberg",
+      "status": "<em>Journal of Political Economy</em> 128(11), 2020, 4211–4257",
+      "journal": "Journal of Political Economy", "volume": "128", "issue": "11", "pages": "4211-4257", "date": "2020",
+      "pdf": "https://www.journals.uchicago.edu/doi/pdf/10.1086/710533",
+      "absFrom": "published_and_forthcoming/productivity_and_organization_in_portuguese_firms.html",
+      "bib": "citations/cmor2020.bib.zip",
+      "versions": [
+        { "date": "2015", "text": "NBER Working Paper 21811", "url": "https://www.nber.org/papers/w21811" },
+        { "date": "2015", "text": "CEPR Discussion Paper 10993" },
+        { "date": "2015", "text": "CEP Discussion Paper 1397, London School of Economics" },
+        { "date": "2015", "text": "CESifo Working Paper 5678" },
+        { "date": "2016", "text": "Banco de Portugal Working Paper 2016-04" },
+        { "date": "2020", "text": "<em>Journal of Political Economy</em> 128(11), 4211–4257" }
+      ],
+      "extras": [
+        { "label": "Supplemental material", "url": "https://www.journals.uchicago.edu/doi/suppl/10.1086/710533" }
+      ] },
+
+    { "slug": "exporting-and-organizational-change", "theme": "firms", "year": 2018,
+      "title": "Exporting and Organizational Change",
+      "authors": ["Lorenzo Caliendo", "Ferdinando Monte", "Esteban Rossi-Hansberg"],
+      "with": "Ferdinando Monte and Esteban Rossi-Hansberg",
+      "status": "In L. Y. Ing and M. Yu (eds.), <em>World Trade Evolution: Growth, Productivity and Employment</em>, Routledge, 2018",
+      "date": "2018",
+      "pdf": "LOCAL/exporting-and-organizational-change.pdf",
+      "absFrom": "published_and_forthcoming/exporting_and_organizational_trade.html",
+      "absLabel": "Introduction",
+      "bib": "citations/cme2018.bib.zip",
+      "versions": [
+        { "date": "2017", "text": "NBER Working Paper 23630", "url": "https://www.nber.org/papers/w23630" },
+        { "date": "2017", "text": "CEPR Discussion Paper 12177" }
+      ] },
+
+    { "slug": "anatomy-of-french-production-hierarchies", "theme": "firms", "year": 2015,
+      "title": "The Anatomy of French Production Hierarchies",
+      "authors": ["Lorenzo Caliendo", "Ferdinando Monte", "Esteban Rossi-Hansberg"],
+      "with": "Ferdinando Monte and Esteban Rossi-Hansberg",
+      "status": "<em>Journal of Political Economy</em> 123(4), 2015, 809–852",
+      "journal": "Journal of Political Economy", "volume": "123", "issue": "4", "pages": "809-852", "date": "2015",
+      "pdf": "LOCAL/anatomy-of-french-production-hierarchies.pdf",
+      "absFrom": "published_and_forthcoming/the_anatomy_of_french_production_hierarchies.html",
+      "bib": "citations/cmr2015.bib.zip",
+      "versions": [
+        { "date": "2012", "text": "NBER Working Paper 18259", "url": "https://www.nber.org/papers/w18259" },
+        { "date": "2012", "text": "CEPR Discussion Paper 9073" },
+        { "date": "2012", "text": "Cowles Foundation Discussion Paper 1867" },
+        { "date": "2015", "text": "<em>Journal of Political Economy</em> 123(4), 809–852" }
+      ],
+      "extras": [
+        { "label": "Online appendix", "url": "LOCAL/anatomy-of-french-production-hierarchies-appendix.pdf" }
+      ] },
+
+    { "slug": "impact-of-trade-on-organization-and-productivity", "theme": "firms", "year": 2012,
+      "title": "The Impact of Trade on Organization and Productivity",
+      "authors": ["Lorenzo Caliendo", "Esteban Rossi-Hansberg"],
+      "with": "Esteban Rossi-Hansberg",
+      "status": "<em>The Quarterly Journal of Economics</em> 127(3), 2012, 1393–1467",
+      "journal": "Quarterly Journal of Economics", "volume": "127", "issue": "3", "pages": "1393-1467", "date": "2012",
+      "pdf": "LOCAL/impact-of-trade-on-organization-and-productivity.pdf",
+      "absFrom": "published_and_forthcoming/the_impact_of_trade_on_organization_and_productivity.html",
+      "bib": "citations/cr2012.bib.zip",
+      "versions": [
+        { "date": "2011", "text": "NBER Working Paper 17308", "url": "https://www.nber.org/papers/w17308" },
+        { "date": "2011", "text": "CEPR Discussion Paper 8535" },
+        { "date": "2012", "text": "<em>The Quarterly Journal of Economics</em> 127(3), 1393–1467" }
+      ],
+      "extras": [
+        { "label": "Presentation slides", "url": "LOCAL/impact-of-trade-on-organization-and-productivity-slides.pdf" }
+      ] },
+
+    { "slug": "distortions-structure-world-economy", "theme": "growth", "year": 2022,
+      "title": "Distortions and the Structure of the World Economy",
+      "authors": ["Lorenzo Caliendo", "Fernando Parro", "Aleh Tsyvinski"],
+      "with": "Fernando Parro and Aleh Tsyvinski",
+      "status": "<em>American Economic Journal: Macroeconomics</em> 14(4), 2022, 274–308",
+      "journal": "American Economic Journal: Macroeconomics", "volume": "14", "issue": "4", "pages": "274-308", "date": "2022",
+      "pdf": "LOCAL/distortions-structure-world-economy.pdf",
+      "absFrom": "published_and_forthcoming/distortions_and_structures_of_the_world_economy.html",
+      "bib": "citations/cpt2018.bib.zip",
+      "versions": [
+        { "date": "April 2017", "text": "NBER Working Paper 23332", "url": "https://www.nber.org/papers/w23332" },
+        { "date": "2022", "text": "<em>American Economic Journal: Macroeconomics</em> 14(4), 274–308" }
+      ] },
+
+    { "slug": "comment-globalization-trade-imbalances-inequality", "theme": "growth", "year": 2023,
+      "title": "A Comment on: Globalization, Trade Imbalances and Inequality",
+      "authors": ["Lorenzo Caliendo"],
+      "status": "<em>Journal of Monetary Economics</em> 133, 2023, 73–76",
+      "journal": "Journal of Monetary Economics", "volume": "133", "pages": "73-76", "date": "2023",
+      "pdf": "https://www.sciencedirect.com/science/article/abs/pii/S0304393222001350",
+      "versions": [] },
+
+    { "slug": "dynamics-heckscher-ohlin-theory", "theme": "growth", "year": 2010,
+      "title": "On the Dynamics of the Heckscher–Ohlin Theory",
+      "authors": ["Lorenzo Caliendo"],
+      "status": "Working paper, 2010",
+      "date": "2010",
+      "pdf": "LOCAL/dynamics-heckscher-ohlin-theory.pdf",
+      "absFrom": "working_papers/on_the_dynamics_of_the_hecksher_orlin_theory.html",
+      "bib": "citations/c2011.bib.zip",
+      "versions": [
+        { "date": "2010", "text": "Milton Friedman Institute Working Paper 2010-011, University of Chicago" }
+      ] }
+
+  ]
+}
