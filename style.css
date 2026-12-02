@@ -1,17 +1,17 @@
-/* lcaliendo.github.io — an academic site.
+/* lcaliendo.github.io - an academic site.
    A bibliography grouped by theme, with a dated version history on every paper. */
 :root{
-  --bg:#FDFDFC; --fg:#17191B; --muted:#53575B; --faint:#85898D;
+  --bg:#FDFDFC; --fg:#17191B; --muted:#4E5256; --faint:#6F7478;
   --rule:#E3E4E1; --accent:#1E3A5F; --panel:#F5F5F2;
   --text:"Source Serif 4",Georgia,"Times New Roman",serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#101214;--fg:#E7E8E5;--muted:#A6AAAE;--faint:#7C8084;--rule:#262A2D;--accent:#9DBBDC;--panel:#191C1F;color-scheme:dark}
+  :root{--bg:#101214;--fg:#E7E8E5;--muted:#AEB2B6;--faint:#8A8F93;--rule:#262A2D;--accent:#9DBBDC;--panel:#191C1F;color-scheme:dark}
 }
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font-family:var(--text);font-size:17px;line-height:1.55;margin:0}
-.wrap{max-width:760px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+body{background:var(--bg);color:var(--fg);font-family:var(--text);font-size:18px;line-height:1.58;margin:0}
+.wrap{max-width:780px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
 a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 26%,transparent)}
 a:hover{border-bottom-color:var(--accent)}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -20,77 +20,77 @@ em{font-style:italic}
 
 /* masthead */
 header.top{padding-block:3.4rem 1.5rem}
-h1{font-size:clamp(1.8rem,4.6vw,2.3rem);font-weight:600;letter-spacing:-.012em;line-height:1.14;margin:0}
-.role{margin:.6rem 0 0;font-size:1.02rem;max-width:50ch}
-.affil{margin:.55rem 0 0;font-size:.93rem;color:var(--muted);line-height:1.7}
+h1{font-size:clamp(1.95rem,4.8vw,2.45rem);font-weight:600;letter-spacing:-.012em;line-height:1.14;margin:0}
+.role{margin:.65rem 0 0;font-size:1.06rem;max-width:50ch}
+.affil{margin:.6rem 0 0;font-size:.97rem;color:var(--muted);line-height:1.75}
 .affil a{color:var(--muted);border-bottom-color:color-mix(in srgb,var(--muted) 25%,transparent)}
 .affil a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-.addr{margin:1rem 0 0;font-size:.89rem;color:var(--muted);line-height:1.65}
-.links{margin:1rem 0 0;font-size:.89rem}
+.addr{margin:1rem 0 0;font-size:.94rem;color:var(--muted);line-height:1.7}
+.links{margin:1rem 0 0;font-size:.95rem}
 
-section{padding-block:2.1rem;border-top:1px solid var(--rule)}
-h2{font-family:var(--mono);font-size:.73rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin:0 0 1.25rem}
-.intro{font-size:1rem;max-width:68ch;margin:0}
+section{padding-block:2.2rem;border-top:1px solid var(--rule)}
+h2{font-family:var(--mono);font-size:.86rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin:0 0 1.3rem}
+.intro{font-size:1.03rem;max-width:68ch;margin:0}
 .intro + .intro{margin-top:.65rem}
 
 /* chronological / by-topic switch */
-.viewtoggle{font-family:var(--mono);font-size:.76rem;margin:-.5rem 0 1.1rem}
+.viewtoggle{font-family:var(--mono);font-size:.86rem;margin:-.5rem 0 1.1rem}
 .viewtoggle a,.viewtoggle span{display:inline-block;margin-right:1.4rem}
 .viewtoggle .cur{color:var(--fg);border-bottom:1px solid var(--fg);padding-bottom:1px}
-.topics{font-size:.88rem;color:var(--muted);margin:1rem 0 0;line-height:2;max-width:68ch}
+.topics{font-size:.95rem;color:var(--muted);margin:1rem 0 0;line-height:2;max-width:68ch}
 .topics a{color:var(--muted);border-bottom-color:color-mix(in srgb,var(--muted) 25%,transparent)}
 .topics a:hover{color:var(--accent);border-bottom-color:var(--accent)}
 
+/* the research overview, set apart from the paper lists */
+.overview{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:0 4px 4px 0;padding:1.05rem 1.25rem}
+.overview .t{margin-bottom:.18rem}
+.ovnote{font-family:var(--mono);font-size:.82rem;color:var(--faint);margin:.5rem 0 0}
+
 /* bibliography */
 ol.bib{list-style:none;counter-reset:ref;padding:0;margin:0}
-ol.bib li{padding:0 0 1.05rem 2.4rem;margin-bottom:1.05rem;border-bottom:1px solid var(--rule);position:relative;min-width:0}
+ol.bib li{padding:0 0 1.15rem 2.5rem;margin-bottom:1.15rem;border-bottom:1px solid var(--rule);position:relative;min-width:0}
 ol.bib li:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
-ol.bib li::before{counter-increment:ref;content:counter(ref) ".";position:absolute;left:0;top:.1rem;font-family:var(--mono);font-size:.75rem;color:var(--faint);font-variant-numeric:tabular-nums}
-.t{font-size:1.04rem;font-weight:600;line-height:1.38;margin:0 0 .22rem;max-width:66ch}
+ol.bib li::before{counter-increment:ref;content:counter(ref) ".";position:absolute;left:0;top:.12rem;font-family:var(--mono);font-size:.84rem;color:var(--faint);font-variant-numeric:tabular-nums}
+.t{font-size:1.08rem;font-weight:600;line-height:1.38;margin:0 0 .24rem;max-width:66ch}
 .t a{border-bottom-color:color-mix(in srgb,var(--accent) 22%,transparent)}
-.m{font-size:.93rem;color:var(--muted);margin:0;max-width:68ch}
+.m{font-size:.97rem;color:var(--muted);margin:0;max-width:68ch}
 /* the venue carries the weight; version lines stay quiet in italic */
 .m em,.publine em{font-style:normal;font-weight:600;color:var(--fg)}
-.w{font-family:var(--mono);font-size:.735rem;color:var(--faint);margin:.4rem 0 0;line-height:1.8;max-width:70ch}
+.w{font-family:var(--mono);font-size:.86rem;color:var(--faint);margin:.45rem 0 0;line-height:1.75;max-width:70ch}
 .w b{color:var(--muted);font-weight:500}
 .w a{color:var(--faint);border-bottom-color:color-mix(in srgb,var(--faint) 32%,transparent)}
 .w a:hover{color:var(--accent);border-bottom-color:var(--accent)}
 .w .sep{color:var(--rule);margin:0 .35rem}
 
 /* paper page */
-.back{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);display:inline-block;margin-bottom:1.8rem;border-bottom:0}
+.back{font-family:var(--mono);font-size:.84rem;letter-spacing:.07em;text-transform:uppercase;color:var(--faint);display:inline-block;margin-bottom:1.8rem;border-bottom:0}
 .back:hover{color:var(--accent)}
 header.paper{padding-block:3rem 1.4rem}
-header.paper h1{font-size:clamp(1.45rem,3.6vw,1.9rem);line-height:1.22;max-width:30ch}
-.byline{margin:.7rem 0 0;font-size:.98rem;color:var(--muted)}
-.publine{margin:.25rem 0 0;font-size:.98rem}
-.getit{margin:1.2rem 0 0;font-family:var(--mono);font-size:.78rem}
-.getit a{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:.3rem .72rem;margin:0 .4rem .4rem 0;color:var(--fg)}
+header.paper h1{font-size:clamp(1.55rem,3.6vw,2rem);line-height:1.22;max-width:30ch}
+.byline{margin:.7rem 0 0;font-size:1.01rem;color:var(--muted)}
+.publine{margin:.25rem 0 0;font-size:1.01rem}
+.getit{margin:1.2rem 0 0;font-family:var(--mono);font-size:.86rem}
+.getit a{display:inline-block;border:1px solid var(--rule);border-radius:3px;padding:.34rem .78rem;margin:0 .4rem .45rem 0;color:var(--fg)}
 .getit a:hover{border-color:var(--accent);color:var(--accent)}
-.abstract p{max-width:68ch;text-align:justify;hyphens:auto;margin:0}
+.abstract p{font-size:1.01rem;max-width:68ch;text-align:justify;hyphens:auto;margin:0}
 
 /* version history */
 ol.versions{list-style:none;padding:0;margin:0}
-ol.versions li{display:grid;grid-template-columns:9.5rem 1fr;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--rule);align-items:baseline}
+ol.versions li{display:grid;grid-template-columns:10.5rem 1fr;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--rule);align-items:baseline}
 ol.versions li:last-child{border-bottom:0}
-ol.versions .vd{font-family:var(--mono);font-size:.76rem;color:var(--accent);font-variant-numeric:tabular-nums}
-ol.versions .vt{font-size:.93rem;color:var(--muted);max-width:60ch}
-
-/* the research overview, set apart from the paper lists */
-.overview{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:0 4px 4px 0;padding:1.05rem 1.25rem}
-.overview .t{margin-bottom:.18rem}
-.ovnote{font-family:var(--mono);font-size:.74rem;color:var(--faint);margin:.5rem 0 0}
+ol.versions .vd{font-family:var(--mono);font-size:.86rem;color:var(--accent);font-variant-numeric:tabular-nums}
+ol.versions .vt{font-size:.97rem;color:var(--muted);max-width:60ch}
 
 ul.mat{list-style:none;padding:0;margin:0}
-ul.mat li{padding:.5rem 0;border-bottom:1px solid var(--rule);font-size:.95rem}
+ul.mat li{padding:.55rem 0;border-bottom:1px solid var(--rule);font-size:.99rem}
 ul.mat li:last-child{border-bottom:0}
-.media{font-size:.93rem;color:var(--muted);max-width:68ch}
+.media{font-size:.97rem;color:var(--muted);max-width:68ch}
 
-footer{padding-block:1.9rem 3.5rem;border-top:1px solid var(--rule);color:var(--faint);font-size:.82rem;font-family:var(--mono);line-height:1.85}
+footer{padding-block:1.9rem 3.5rem;border-top:1px solid var(--rule);color:var(--faint);font-size:.88rem;font-family:var(--mono);line-height:1.9}
 
 @media(max-width:620px){
-  body{font-size:16px}
-  ol.bib li{padding-left:1.8rem}
-  ol.versions li{grid-template-columns:1fr;gap:.1rem;padding:.55rem 0}
+  body{font-size:17px}
+  ol.bib li{padding-left:1.9rem}
+  ol.versions li{grid-template-columns:1fr;gap:.1rem;padding:.6rem 0}
   .abstract p{text-align:left}
 }
