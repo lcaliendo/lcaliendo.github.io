@@ -26,6 +26,16 @@
         { "date": "August 2025", "text": "Cowles Foundation Discussion Paper 2448R1", "url": "https://cowles.yale.edu/sites/default/files/2025-09/d2448r1.pdf" }
       ] },
 
+    { "slug": "quantitative-trade-policy-changing-world", "theme": "policy", "cat": "handbook", "year": 2025,
+      "title": "Quantitative Trade Policy in a Changing World",
+      "authors": ["Lorenzo Caliendo", "Fernando Parro"],
+      "with": "Fernando Parro",
+      "status": "<em>NBER Reporter</em> 2025:4",
+      "journal": "NBER Reporter",
+      "date": "2025",
+      "pdf": "https://www.nber.org/reporter/2025number4/quantitative-trade-policy-changing-world",
+      "versions": [] },
+
     { "slug": "reciprocity-and-the-china-shock", "theme": "policy", "also": ["labor"], "year": 2024,
       "title": "Reciprocity and the China Shock",
       "authors": ["Chad P. Bown", "Lorenzo Caliendo", "Fernando Parro", "Robert W. Staiger", "Alan O. Sykes"],
@@ -250,7 +260,7 @@
         { "label": "Slides", "url": "LOCAL/regional-and-sectoral-slides.pdf" }
       ] },
 
-    { "slug": "refugee-crisis-labor-supply-capital", "theme": "labor", "year": 2023,
+    { "slug": "refugee-crisis-labor-supply-capital", "theme": "labor", "cat": "handbook", "year": 2023,
       "title": "Labor Supply Shocks and Capital Accumulation: The Short- and Long-Run Effects of the Refugee Crisis in Europe",
       "authors": ["Lorenzo Caliendo", "Luca David Opromolla", "Fernando Parro", "Alessandro Sforza"],
       "with": "Luca David Opromolla, Fernando Parro and Alessandro Sforza",

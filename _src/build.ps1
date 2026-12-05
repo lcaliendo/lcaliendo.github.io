@@ -61,7 +61,7 @@ $masthead = @'
 <a href="https://som.yale.edu/faculty/lorenzo-caliendo">Yale School of Management</a> &middot;
 <a href="https://jackson.yale.edu/person/lorenzo-caliendo/">Jackson School of Global Affairs</a> &middot;
 <a href="https://economics.yale.edu/people/lorenzo-caliendo">Department of Economics</a> &middot;
-<a href="https://cowles.yale.edu/">Cowles Foundation</a> &middot;
+<a href="https://cowles.yale.edu/international-trade">Cowles Foundation</a> &middot;
 <a href="https://www.nber.org/people/lorenzo_caliendo">NBER</a>
 </p>
 <p class="addr">Yale School of Management, Office 2504<br>165 Whitney Avenue, New Haven, CT 06511-3729<br>lorenzo.caliendo@yale.edu &middot; +1 203 432 4069</p>
@@ -99,16 +99,6 @@ $pressSection = @'
 <li><a href="https://blogs.lse.ac.uk/usappblog/2015/01/20/nafta-led-to-mexico-increasing-its-trade-in-intermediate-goods-resulting-in-welfare-and-trade-growth/">NAFTA led to Mexico increasing its trade in intermediate goods</a> &middot; USAPP, LSE, December 2014</li>
 <li><a href="https://cepr.org/voxeu/columns/firms-reorganise-grow-hiring-workers-know-and-earn-less">Firms reorganise to grow, by hiring workers that know and earn less</a> &middot; VoxEU, August 2012</li>
 </ul></div></section>
-'@
-
-$overviewSection = @'
-<section><div class="wrap"><h2>Overview of the research program</h2>
-<div class="overview">
-<p class="t"><a href="https://www.nber.org/reporter/2025number4/quantitative-trade-policy-changing-world">Quantitative Trade Policy in a Changing World</a></p>
-<p class="m"><em>NBER Reporter</em> 2025:4. With Fernando Parro.</p>
-<p class="ovnote">A summary of the research on trade policy described below.</p>
-</div>
-</div></section>
 '@
 
 $footer = '<footer><div class="wrap">PhD, University of Chicago, 2010<br>Last updated December 2026</div></footer>'
@@ -289,7 +279,6 @@ $ix = New-Object System.Text.StringBuilder
 $catJumps = ($catOrder | ForEach-Object { "<a href=`"#$($_.id)`">$($_.name)</a>" }) -join ' &middot; '
 [void]$ix.AppendLine("<p class=`"topics`">$catJumps</p>")
 [void]$ix.AppendLine('</div></section>')
-[void]$ix.AppendLine($overviewSection)
 
 foreach ($cat in $catOrder) {
   $inCat = @($data.papers | Where-Object { (Get-Category $_) -eq $cat.id })
