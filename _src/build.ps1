@@ -69,11 +69,32 @@ $masthead = @'
 </div></header>
 '@
 
+$policySection = @'
+<section><div class="wrap"><h2>Use by policy institutions</h2><ul class="mat">
+<li><a href="https://www.imf.org/-/media/files/publications/weo/2025/april/english/ch1.pdf">World Economic Outlook, April 2025</a> &middot; International Monetary Fund. Box 1.2 builds its tariff scenarios on three models: the IMF's GIMF model and two trade models based on Caliendo and Parro (2015) and on Caliendo, Feenstra, Romalis and Taylor (2023).</li>
+<li><a href="https://www.usitc.gov/publications/332/imports_plastic_and_rubber_products_china.htm">Imports of Plastic and Rubber Products from China: An Application of the Caliendo Dvorkin Parro Model</a> &middot; United States International Trade Commission, Office of Economics Working Paper 2022-05-D, David Riker, May 2022.</li>
+<li><a href="https://www.bankofcanada.ca/2018/11/staff-working-paper-2018-57/">The Trade War in Numbers</a> &middot; Bank of Canada Staff Working Paper 2018-57, Karyne B. Charbonneau and Anthony Landry, November 2018. Applies the Ricardian model of Caliendo and Parro (2015) to quantify the long-run effects of the 2018 tariffs.</li>
+<li><a href="https://cepr.org/voxeu/columns/recent-trade-policy-actions-insights-multiple-models">Recent trade policy actions: insights from multiple models</a> &middot; VoxEU. Compares tariff estimates across frameworks, among them models built on Caliendo and Parro (2015).</li>
+</ul></div></section>
+'@
+
+$talksSection = @'
+<section><div class="wrap"><h2>Panels and conferences</h2><ul class="mat">
+<li><a href="https://www.nber.org/research/videos/2022-international-trade-investment-panel-sanctions-and-global-economy">Sanctions and the Global Economy</a> &middot; Panel, NBER Summer Institute, International Trade and Investment Program, 13 July 2022. With Ruediger Bachmann, David Baqaee, Oleg Itskhoki and Guido Lorenzoni; moderated by Stephen J. Redding. <a href="https://www.youtube.com/watch?v=x7PN_OXa1Ew">Video</a>.</li>
+<li><a href="https://economics.yale.edu/tariffdaynovember2025">Trade (Tariff) Day</a> &middot; Yale University, November 2025. Co-organised with Samuel Kortum.</li>
+<li><a href="https://www.nber.org/papers/w34003">Tariffs and Trade Deficits</a> &middot; Presented at the NBER Summer Institute, International Finance and Macroeconomics, Boston, July 2026. Discussant: Fabrizio Perri, Federal Reserve Bank of Minneapolis (<a href="http://www.fperri.net/discussions/CKP_fperri.pdf">slides</a>).</li>
+<li><a href="https://www.nber.org/conferences/international-trade-and-investment-program-meeting-fall-2026">NBER International Trade and Investment Program Meeting</a> &middot; SIEPR, Stanford University, 20&ndash;21 November 2026. Presented <em>Tariffs and Trade Deficits</em>.</li>
+</ul></div></section>
+'@
+
 $pressSection = @'
 <section><div class="wrap"><h2>Commentary and press</h2><ul class="mat">
+<li><a href="https://www.economist.com/finance-and-economics/2026/10/22/new-research-tries-to-defuse-the-china-shock">New research tries to defuse the &ldquo;China shock&rdquo;</a> &middot; The Economist, 22 October 2026. On the aggregate effect of the China shock, discussing Caliendo, Dvorkin and Parro (2019)</li>
+<li><a href="https://economics.yale.edu/news/251002/new-research-shows-tariffs-lead-smaller-deficits-higher-prices-and-lower-real-consumption-us">New research shows that tariffs lead to smaller deficits, higher prices and lower real consumption in the US</a> &middot; Yale Department of Economics, 2 October 2025</li>
+<li><a href="https://cepr.org/voxeu/columns/voluntary-emission-restraints-developing-economies-limited-role-trade-policy">Voluntary emission restraints in developing economies: the limited role of trade policy</a> &middot; VoxEU, 30 July 2024. With Marcelo Dolabella, Mauricio Mesquita Moreira, Matthew Murillo and Fernando Parro</li>
 <li><a href="https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/40/2020/03/Articulo-EyM-03202020.pdf">Econom&iacute;a y Mercado</a> &middot; Diario El Pa&iacute;s, Uruguay, March 2020</li>
 <li><a href="https://cepr.org/voxeu/columns/economic-effects-goods-and-factor-market-integration">The economic effects of goods and factor market integration</a> &middot; VoxEU, October 2017</li>
-<li><a href="https://voxeu.org/article/theory-and-evidence-last-two-decades-tariff-reductions">Theory and evidence for the last two decades of tariff reductions</a> &middot; VoxEU, April 2017</li>
+<li><a href="https://cepr.org/voxeu/columns/theory-and-evidence-last-two-decades-tariff-reductions">Theory and evidence for the last two decades of tariff reductions</a> &middot; VoxEU, April 2017</li>
 <li><a href="https://cepr.org/voxeu/columns/organisation-production-and-firm-level-productivity">The organisation of production and firm-level productivity</a> &middot; VoxEU, January 2016</li>
 <li><a href="https://blogs.lse.ac.uk/usappblog/2015/01/20/nafta-led-to-mexico-increasing-its-trade-in-intermediate-goods-resulting-in-welfare-and-trade-growth/">NAFTA led to Mexico increasing its trade in intermediate goods</a> &middot; USAPP, LSE, December 2014</li>
 <li><a href="https://cepr.org/voxeu/columns/firms-reorganise-grow-hiring-workers-know-and-earn-less">Firms reorganise to grow, by hiring workers that know and earn less</a> &middot; VoxEU, August 2012</li>
@@ -85,7 +106,7 @@ $overviewSection = @'
 <div class="overview">
 <p class="t"><a href="https://www.nber.org/reporter/2025number4/quantitative-trade-policy-changing-world">Quantitative Trade Policy in a Changing World</a></p>
 <p class="m"><em>NBER Reporter</em> 2025:4. With Fernando Parro.</p>
-<p class="ovnote">A summary of the research described below.</p>
+<p class="ovnote">A summary of the research on trade policy described below.</p>
 </div>
 </div></section>
 '@
@@ -117,11 +138,57 @@ function Render-Li($p) {
   return $out
 }
 
-function Get-Toggle([string]$current) {
-  $a = if ($current -eq 'topic') { '<span class="cur">Listed by topic</span>' } else { '<a href="index.html">Listed by topic</a>' }
-  $b = if ($current -eq 'chrono') { '<span class="cur">Listed chronologically</span>' } else { '<a href="research-chronological.html">Listed chronologically</a>' }
-  return "<p class=`"viewtoggle`">$a$b</p>"
+# Publication category: peer-reviewed article, handbook/comment/chapter, or working paper.
+function Get-Category($p) {
+  if ($p.cat) { return [string]$p.cat }
+  $s = Get-Plain $p.status
+  if ($s -match '^(Working paper|Revise and resubmit)') { return 'working' }
+  if ($s -match '^In ')          { return 'handbook' }
+  if ($s -match 'Handbook of')   { return 'handbook' }
+  if ((Get-Plain $p.title) -match '^A Comment on') { return 'handbook' }
+  return 'peer'
 }
+
+# Which topic a paper sits under in the category view. A paper appears once there,
+# so catTheme overrides theme where the primary topic differs from the shelf it belongs on.
+function Get-CatTheme($p) {
+  if ($p.catTheme) { return $p.catTheme }
+  return $p.theme
+}
+
+# Front-page grouping: the peer-reviewed list runs in two groups, so everything
+# that is not an organizations paper sits in the main group.
+function Get-CatGroup($p) {
+  if ((Get-CatTheme $p) -eq 'firms') { return 'firms' }
+  return 'main'
+}
+
+# Sort key for when a paper first circulated: YYYYMMDD taken from the earliest
+# version's date. A bare year sorts as 1 January; a paper with no version history
+# falls back to its publication year.
+$monthNames = @('January','February','March','April','May','June','July','August','September','October','November','December')
+function Get-CircKey($p) {
+  $d = ''
+  if ($p.versions -and $p.versions.Count -gt 0) { $d = [string]$p.versions[0].date }
+  if (-not $d) { return ([int]$p.year * 10000) }
+  if ($d -match '(\d{4})') { $y = [int]$matches[1] } else { return ([int]$p.year * 10000) }
+  $mo = 0
+  for ($i = 0; $i -lt 12; $i++) { if ($d -match $monthNames[$i]) { $mo = $i + 1; break } }
+  $day = 0
+  if ($d -match '^(\d{1,2})\s') { $day = [int]$matches[1] }
+  return ($y * 10000 + $mo * 100 + $day)
+}
+
+function Get-Toggle([string]$current) {
+  $a = if ($current -eq 'cat')    { '<span class="cur">Listed by category</span>' }      else { '<a href="index.html">Listed by category</a>' }
+  $b = if ($current -eq 'topic')  { '<span class="cur">Listed by topic</span>' }         else { '<a href="research-topics.html">Listed by topic</a>' }
+  $c = if ($current -eq 'chrono') { '<span class="cur">Listed chronologically</span>' }  else { '<a href="research-chronological.html">Listed chronologically</a>' }
+  return "<p class=`"viewtoggle`">$a$b$c</p>"
+}
+
+# Category view: peer-reviewed first in two groups; then handbooks, reviews and comments; then working papers.
+$catOrder       = @(@{id='peer';name='Peer-reviewed articles'},@{id='handbook';name='Handbooks, reviews and comments'},@{id='working';name='Working papers'})
+$peerGroupOrder = @('main','firms')
 
 # ============================= paper pages ===================================
 $built = 0
@@ -160,6 +227,7 @@ foreach ($p in $data.papers) {
 
   $btns = New-Object System.Collections.ArrayList
   if ($pdf) { [void]$btns.Add("<a href=`"$pdf`">Paper</a>") }
+  if ($p.versions -and $p.versions.Count -gt 0) { [void]$btns.Add('<a href="#versions">Versions</a>') }
   if ($p.bib) { [void]$btns.Add("<a href=`"../$($p.bib)`" download>Citation</a>") }
   foreach ($e in $p.extras) { [void]$btns.Add("<a href=`"$(Expand-Url $e.url)`">$($e.label)</a>") }
   if ($btns.Count) { [void]$sb.AppendLine("<p class=`"getit`">$($btns -join '')</p>") }
@@ -173,7 +241,7 @@ foreach ($p in $data.papers) {
   }
 
   if ($p.versions -and $p.versions.Count -gt 0) {
-    [void]$sb.AppendLine('<section><div class="wrap"><h2>Versions</h2><ol class="versions">')
+    [void]$sb.AppendLine('<section id="versions"><div class="wrap"><h2>Versions</h2><ol class="versions">')
     foreach ($v in $p.versions) {
       $txt = $v.text
       if ($v.url) { $txt = "<a href=`"$(Expand-Url $v.url)`">$txt</a>" }
@@ -204,7 +272,7 @@ foreach ($p in $data.papers) {
   $built++
 }
 
-# ========================= index.html (by topic) =============================
+# ===================== index.html (by category, default) =====================
 $linkPrefix = ''
 $ix = New-Object System.Text.StringBuilder
 [void]$ix.AppendLine($docHead)
@@ -216,29 +284,46 @@ $ix = New-Object System.Text.StringBuilder
 [void]$ix.AppendLine($masthead)
 [void]$ix.AppendLine('<main>')
 [void]$ix.AppendLine('<section><div class="wrap"><h2>Research</h2>')
-[void]$ix.AppendLine((Get-Toggle 'topic'))
-[void]$ix.AppendLine('<p class="intro">International trade, economic geography, and the quantitative evaluation of trade policy. My work develops methods for computing counterfactuals in general equilibrium models whose fundamentals are not observed, and applies them to trade agreements, tariffs, regional and sectoral shocks, labor market adjustment, migration, and trade imbalances.</p>')
+[void]$ix.AppendLine((Get-Toggle 'cat'))
 [void]$ix.AppendLine('<p class="intro">Each paper has its own page giving the abstract, the replication materials, and the full sequence of versions with dates.</p>')
-$jumps = ($data.themes | ForEach-Object { "<a href=`"#$($_.id)`">$($_.name)</a>" }) -join ' &middot; '
-[void]$ix.AppendLine("<p class=`"topics`">$jumps</p>")
+$catJumps = ($catOrder | ForEach-Object { "<a href=`"#$($_.id)`">$($_.name)</a>" }) -join ' &middot; '
+[void]$ix.AppendLine("<p class=`"topics`">$catJumps</p>")
 [void]$ix.AppendLine('</div></section>')
 [void]$ix.AppendLine($overviewSection)
 
-foreach ($theme in $data.themes) {
-  $items = @($data.papers |
-             Where-Object { $_.theme -eq $theme.id -or ($_.also -and ($_.also -contains $theme.id)) } |
-             Sort-Object -Property @{Expression={Get-Rank $_};Descending=$false}, @{Expression='year';Descending=$true}, @{Expression='ord';Descending=$false})
-  if (-not $items.Count) { continue }
-  [void]$ix.AppendLine("<section id=`"$($theme.id)`"><div class=`"wrap`"><h2>$($theme.name)</h2><ol class=`"bib`">")
-  foreach ($p in $items) { [void]$ix.AppendLine((Render-Li $p)) }
-  [void]$ix.AppendLine('</ol></div></section>')
+foreach ($cat in $catOrder) {
+  $inCat = @($data.papers | Where-Object { (Get-Category $_) -eq $cat.id })
+  if (-not $inCat.Count) { continue }
+  [void]$ix.AppendLine("<section id=`"$($cat.id)`"><div class=`"wrap`"><h2>$($cat.name)</h2>")
+  if ($cat.id -eq 'peer') {
+    # two groups, each listed in the order the work first circulated, oldest first
+    foreach ($gid in $peerGroupOrder) {
+      $grp = $data.catThemes | Where-Object { $_.id -eq $gid }
+      $items = @($inCat | Where-Object { (Get-CatGroup $_) -eq $gid } |
+                 Sort-Object -Property @{Expression={Get-CircKey $_};Descending=$false}, @{Expression='year';Descending=$false}, @{Expression='ord';Descending=$false})
+      if (-not $items.Count) { continue }
+      [void]$ix.AppendLine("<h3 class=`"sub`">$($grp.name)</h3>")
+      [void]$ix.AppendLine('<ol class="bib">')
+      foreach ($p in $items) { [void]$ix.AppendLine((Render-Li $p)) }
+      [void]$ix.AppendLine('</ol>')
+    }
+  } else {
+    $items = @($inCat | Sort-Object -Property @{Expression={Get-Rank $_};Descending=$false}, @{Expression='year';Descending=$true}, @{Expression='ord';Descending=$false})
+    [void]$ix.AppendLine('<ol class="bib">')
+    foreach ($p in $items) { [void]$ix.AppendLine((Render-Li $p)) }
+    [void]$ix.AppendLine('</ol>')
+  }
+  [void]$ix.AppendLine('</div></section>')
 }
+
+[void]$ix.AppendLine($policySection)
+[void]$ix.AppendLine($talksSection)
 [void]$ix.AppendLine($pressSection)
 [void]$ix.AppendLine('</main>')
 [void]$ix.AppendLine($footer)
-[void]$ix.AppendLine(@'
+[void]$ix.AppendLine(@"
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfilePage","dateModified":"2026-12-01",
+{"@context":"https://schema.org","@type":"ProfilePage","dateModified":"$(Get-Date -Format 'yyyy-MM-dd')",
 "mainEntity":{"@type":"Person","name":"Lorenzo Caliendo",
 "jobTitle":"Won Park Hahn Professor of Global Affairs and Management, and Professor of Economics",
 "email":"lorenzo.caliendo@yale.edu","url":"https://lcaliendo.github.io/",
@@ -247,9 +332,39 @@ foreach ($theme in $data.themes) {
 "knowsAbout":["International trade","Trade policy","Quantitative trade models","Economic geography","Labor market dynamics","Migration"],
 "sameAs":["https://www.nber.org/people/lorenzo_caliendo","https://cowles.yale.edu/people/lorenzo-caliendo"]}}
 </script>
-'@)
+"@)
 [void]$ix.AppendLine('</body></html>')
 Set-Content -Path (Join-Path $repo 'index.html') -Value $ix.ToString() -Encoding UTF8
+
+# ======================== research-topics.html (by topic) ====================
+$tp = New-Object System.Text.StringBuilder
+[void]$tp.AppendLine($docHead)
+[void]$tp.AppendLine('<title>Research, listed by topic &mdash; Lorenzo Caliendo</title>')
+[void]$tp.AppendLine('<meta name="description" content="Research of Lorenzo Caliendo, grouped by topic, with papers listed under every topic they belong to.">')
+[void]$tp.AppendLine($fontLink)
+[void]$tp.AppendLine('<link rel="stylesheet" href="style.css">')
+[void]$tp.AppendLine('</head><body>')
+[void]$tp.AppendLine($masthead)
+[void]$tp.AppendLine('<main>')
+[void]$tp.AppendLine('<section><div class="wrap"><h2>Research</h2>')
+[void]$tp.AppendLine((Get-Toggle 'topic'))
+[void]$tp.AppendLine('<p class="intro">Grouped by topic. Papers that speak to more than one topic are listed under each.</p>')
+$jumps = ($data.themes | ForEach-Object { "<a href=`"#$($_.id)`">$($_.name)</a>" }) -join ' &middot; '
+[void]$tp.AppendLine("<p class=`"topics`">$jumps</p>")
+[void]$tp.AppendLine('</div></section>')
+foreach ($theme in $data.themes) {
+  $items = @($data.papers |
+             Where-Object { $_.theme -eq $theme.id -or ($_.also -and ($_.also -contains $theme.id)) } |
+             Sort-Object -Property @{Expression={Get-Rank $_};Descending=$false}, @{Expression='year';Descending=$true}, @{Expression='ord';Descending=$false})
+  if (-not $items.Count) { continue }
+  [void]$tp.AppendLine("<section id=`"$($theme.id)`"><div class=`"wrap`"><h2>$($theme.name)</h2><ol class=`"bib`">")
+  foreach ($p in $items) { [void]$tp.AppendLine((Render-Li $p)) }
+  [void]$tp.AppendLine('</ol></div></section>')
+}
+[void]$tp.AppendLine('</main>')
+[void]$tp.AppendLine($footer)
+[void]$tp.AppendLine('</body></html>')
+Set-Content -Path (Join-Path $repo 'research-topics.html') -Value $tp.ToString() -Encoding UTF8
 
 # ==================== research-chronological.html ============================
 $ch = New-Object System.Text.StringBuilder
@@ -277,3 +392,4 @@ Set-Content -Path (Join-Path $repo 'research-chronological.html') -Value $ch.ToS
 "paper pages built : $built"
 "index.html        : $([math]::Round((Get-Item (Join-Path $repo 'index.html')).Length/1KB,1)) KB"
 "chronological     : $([math]::Round((Get-Item (Join-Path $repo 'research-chronological.html')).Length/1KB,1)) KB"
+"topics            : $([math]::Round((Get-Item (Join-Path $repo 'research-topics.html')).Length/1KB,1)) KB"

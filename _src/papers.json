@@ -7,6 +7,10 @@
     { "id": "firms",   "name": "Organizations and trade" },
     { "id": "growth",  "name": "Trade, distortions and growth" }
   ],
+  "catThemes": [
+    { "id": "main",  "name": "Aggregate, sectoral and regional effects of trade and migration policy" },
+    { "id": "firms", "name": "Organizations and trade" }
+  ],
   "papers": [
 
     { "slug": "tariffs-and-trade-deficits", "theme": "policy", "year": 2025,
@@ -59,7 +63,7 @@
         { "date": "2022", "text": "NBER Working Paper 30223", "url": "https://www.nber.org/papers/w30223" }
       ] },
 
-    { "slug": "lessons-us-china-trade-relations", "theme": "policy", "also": ["labor"], "year": 2023,
+    { "slug": "lessons-us-china-trade-relations", "theme": "policy", "cat": "handbook", "also": ["labor"], "year": 2023,
       "title": "Lessons from US–China Trade Relations",
       "authors": ["Lorenzo Caliendo", "Fernando Parro"],
       "with": "Fernando Parro",
@@ -70,6 +74,9 @@
       "bib": "citations/cp2022.bib.zip",
       "versions": [
         { "date": "2022", "text": "NBER Working Paper 30335", "url": "https://www.nber.org/papers/w30335" }
+      ],
+      "media": [
+        { "t": "Yale Economic Growth Center", "u": "https://egc.yale.edu/research/review-new-findings-links-between-us-china-trade-and-inequality" }
       ] },
 
     { "slug": "second-best-low-optimal-tariffs", "theme": "policy", "year": 2023,
@@ -168,7 +175,7 @@
         { "label": "Publisher page", "url": "https://www.emerald.com/insight/content/doi/10.1108/S1574-8715(2010)0000007006/full/html" }
       ] },
 
-    { "slug": "trade-and-labor-market-dynamics", "theme": "labor", "also": ["policy", "spatial"], "year": 2019,
+    { "slug": "trade-and-labor-market-dynamics", "theme": "labor", "also": ["policy", "spatial"], "catTheme": "spatial", "year": 2019,
       "title": "Trade and Labor Market Dynamics: General Equilibrium Analysis of the China Trade Shock",
       "authors": ["Lorenzo Caliendo", "Maximiliano Dvorkin", "Fernando Parro"],
       "with": "Maximiliano Dvorkin and Fernando Parro",
@@ -187,6 +194,10 @@
         { "label": "Replication package: data and codes", "url": "https://www.econometricsociety.org/publications/econometrica/browse/supplemental-materials/2019/05/01/trade-and-labor-market-dynamics-general-equilibrium-analysis" },
         { "label": "Supplementary material", "url": "LOCAL/trade-and-labor-market-dynamics-supplement.pdf" },
         { "label": "Four-sector example, codes", "url": "LOCAL/trade-and-labor-market-dynamics-four-sector-example.zip" }
+      ],
+      "media": [
+        { "t": "The Economist", "u": "https://www.economist.com/finance-and-economics/2026/10/22/new-research-tries-to-defuse-the-china-shock" },
+        { "t": "Yale Insights", "u": "https://insights.som.yale.edu/insights/despite-job-losses-us-benefitted-from-surge-of-trade-with-china" }
       ] },
 
     { "slug": "trade-policy-industrial-and-labor-location", "theme": "labor", "also": ["policy", "spatial"], "year": 2020,
@@ -256,7 +267,7 @@
         { "label": "Replication package", "url": "https://www.openicpsr.org/openicpsr/project/191702/view" }
       ] },
 
-    { "slug": "goods-and-factor-market-integration", "theme": "labor", "also": ["policy"], "year": 2021,
+    { "slug": "goods-and-factor-market-integration", "theme": "labor", "also": ["policy"], "catTheme": "policy", "year": 2021,
       "title": "Goods and Factor Market Integration: A Quantitative Assessment of the EU Enlargement",
       "authors": ["Lorenzo Caliendo", "Luca David Opromolla", "Fernando Parro", "Alessandro Sforza"],
       "with": "Luca David Opromolla, Fernando Parro and Alessandro Sforza",
