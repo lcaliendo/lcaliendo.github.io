@@ -206,8 +206,8 @@
         { "label": "Four-sector example, codes", "url": "LOCAL/trade-and-labor-market-dynamics-four-sector-example.zip" }
       ],
       "media": [
-        { "t": "The Economist", "u": "https://www.economist.com/finance-and-economics/2026/10/22/new-research-tries-to-defuse-the-china-shock" },
-        { "t": "Yale Insights", "u": "https://insights.som.yale.edu/insights/despite-job-losses-us-benefitted-from-surge-of-trade-with-china" }
+        { "t": "New research tries to defuse the &ldquo;China shock&rdquo;", "n": "The Economist, 22 October 2026. On the aggregate effect of the China shock", "u": "https://www.economist.com/finance-and-economics/2026/10/22/new-research-tries-to-defuse-the-china-shock" },
+        { "t": "Despite Job Losses, U.S. Benefitted from Surge of Trade with China", "n": "Yale Insights", "u": "https://insights.som.yale.edu/insights/despite-job-losses-us-benefitted-from-surge-of-trade-with-china" }
       ] },
 
     { "slug": "trade-policy-industrial-and-labor-location", "theme": "labor", "also": ["policy", "spatial"], "year": 2020,

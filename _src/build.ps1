@@ -69,6 +69,7 @@ $masthead = @'
 </div></header>
 '@
 
+# Kept but not currently shown on the page.
 $policySection = @'
 <section><div class="wrap"><h2>Use by policy institutions</h2><ul class="mat">
 <li><a href="https://www.imf.org/-/media/files/publications/weo/2025/april/english/ch1.pdf">World Economic Outlook, April 2025</a> &middot; International Monetary Fund. Box 1.2 builds its tariff scenarios on three models: the IMF's GIMF model and two trade models based on Caliendo and Parro (2015) and on Caliendo, Feenstra, Romalis and Taylor (2023).</li>
@@ -78,20 +79,12 @@ $policySection = @'
 </ul></div></section>
 '@
 
-$talksSection = @'
-<section><div class="wrap"><h2>Panels and conferences</h2><ul class="mat">
-<li><a href="https://www.nber.org/research/videos/2022-international-trade-investment-panel-sanctions-and-global-economy">Sanctions and the Global Economy</a> &middot; Panel, NBER Summer Institute, International Trade and Investment Program, 13 July 2022. With Ruediger Bachmann, David Baqaee, Oleg Itskhoki and Guido Lorenzoni; moderated by Stephen J. Redding. <a href="https://www.youtube.com/watch?v=x7PN_OXa1Ew">Video</a>.</li>
-<li><a href="https://economics.yale.edu/tariffdaynovember2025">Trade (Tariff) Day</a> &middot; Yale University, November 2025. Co-organised with Samuel Kortum.</li>
-<li><a href="https://www.nber.org/papers/w34003">Tariffs and Trade Deficits</a> &middot; Presented at the NBER Summer Institute, International Finance and Macroeconomics, Boston, July 2026. Discussant: Fabrizio Perri, Federal Reserve Bank of Minneapolis (<a href="http://www.fperri.net/discussions/CKP_fperri.pdf">slides</a>).</li>
-<li><a href="https://www.nber.org/conferences/international-trade-and-investment-program-meeting-fall-2026">NBER International Trade and Investment Program Meeting</a> &middot; SIEPR, Stanford University, 20&ndash;21 November 2026. Presented <em>Tariffs and Trade Deficits</em>.</li>
-</ul></div></section>
-'@
-
 $pressSection = @'
-<section><div class="wrap"><h2>Commentary and press</h2><ul class="mat">
+<section><div class="wrap"><h2>Commentary and Panels</h2><ul class="mat">
 <li><a href="https://www.economist.com/finance-and-economics/2026/10/22/new-research-tries-to-defuse-the-china-shock">New research tries to defuse the &ldquo;China shock&rdquo;</a> &middot; The Economist, 22 October 2026. On the aggregate effect of the China shock, discussing Caliendo, Dvorkin and Parro (2019)</li>
 <li><a href="https://economics.yale.edu/news/251002/new-research-shows-tariffs-lead-smaller-deficits-higher-prices-and-lower-real-consumption-us">New research shows that tariffs lead to smaller deficits, higher prices and lower real consumption in the US</a> &middot; Yale Department of Economics, 2 October 2025</li>
 <li><a href="https://cepr.org/voxeu/columns/voluntary-emission-restraints-developing-economies-limited-role-trade-policy">Voluntary emission restraints in developing economies: the limited role of trade policy</a> &middot; VoxEU, 30 July 2024. With Marcelo Dolabella, Mauricio Mesquita Moreira, Matthew Murillo and Fernando Parro</li>
+<li><a href="https://www.nber.org/research/videos/2022-international-trade-investment-panel-sanctions-and-global-economy">Sanctions and the Global Economy</a> &middot; Panel, NBER Summer Institute, International Trade and Investment Program, 13 July 2022. With Ruediger Bachmann, David Baqaee, Oleg Itskhoki and Guido Lorenzoni; moderated by Stephen J. Redding. <a href="https://www.youtube.com/watch?v=x7PN_OXa1Ew">Video</a>.</li>
 <li><a href="https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/40/2020/03/Articulo-EyM-03202020.pdf">Econom&iacute;a y Mercado</a> &middot; Diario El Pa&iacute;s, Uruguay, March 2020</li>
 <li><a href="https://cepr.org/voxeu/columns/economic-effects-goods-and-factor-market-integration">The economic effects of goods and factor market integration</a> &middot; VoxEU, October 2017</li>
 <li><a href="https://cepr.org/voxeu/columns/theory-and-evidence-last-two-decades-tariff-reductions">Theory and evidence for the last two decades of tariff reductions</a> &middot; VoxEU, April 2017</li>
@@ -241,8 +234,14 @@ foreach ($p in $data.papers) {
   }
 
   if ($p.media -and $p.media.Count -gt 0) {
-    $ml = ($p.media | ForEach-Object { "<a href=`"$($_.u)`">$($_.t)</a>" }) -join ' &middot; '
-    [void]$sb.AppendLine("<section><div class=`"wrap`"><h2>Selected coverage</h2><p class=`"media`">$ml</p></div></section>")
+    $noted = @($p.media | Where-Object { $_.n })
+    if ($noted.Count -eq $p.media.Count) {
+      $ml = ($p.media | ForEach-Object { "<li><a href=`"$($_.u)`">$($_.t)</a> &middot; $($_.n)</li>" }) -join "`n"
+      [void]$sb.AppendLine("<section><div class=`"wrap`"><h2>Selected coverage</h2><ul class=`"mat`">`n$ml`n</ul></div></section>")
+    } else {
+      $ml = ($p.media | ForEach-Object { "<a href=`"$($_.u)`">$($_.t)</a>" }) -join ' &middot; '
+      [void]$sb.AppendLine("<section><div class=`"wrap`"><h2>Selected coverage</h2><p class=`"media`">$ml</p></div></section>")
+    }
   }
 
   [void]$sb.AppendLine('</main>')
@@ -305,8 +304,6 @@ foreach ($cat in $catOrder) {
   [void]$ix.AppendLine('</div></section>')
 }
 
-[void]$ix.AppendLine($policySection)
-[void]$ix.AppendLine($talksSection)
 [void]$ix.AppendLine($pressSection)
 [void]$ix.AppendLine('</main>')
 [void]$ix.AppendLine($footer)
