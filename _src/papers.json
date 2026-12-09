@@ -50,8 +50,8 @@
 
     { "slug": "voluntary-emission-restraints", "theme": "policy", "year": 2024,
       "title": "Voluntary Emission Restraints in Developing Economies: The Role of Trade Policy",
-      "authors": ["Lorenzo Caliendo", "Marcelo Dolabella", "Mauricio Moreira", "Matthew Murillo", "Fernando Parro"],
-      "with": "Marcelo Dolabella, Mauricio Moreira, Matthew Murillo and Fernando Parro",
+      "authors": ["Lorenzo Caliendo", "Marcelo Dolabella", "Mauricio Mesquita Moreira", "Matthew Murillo", "Fernando Parro"],
+      "with": "Marcelo Dolabella, Mauricio Mesquita Moreira, Matthew Murillo and Fernando Parro",
       "status": "Working paper, May 2024",
       "date": "2024/05",
       "pdf": "LOCAL/voluntary-emission-restraints.pdf",
@@ -64,8 +64,9 @@
       "title": "Foundation of the Small Open Economy Model with Product Differentiation",
       "authors": ["Lorenzo Caliendo", "Robert C. Feenstra"],
       "with": "Robert C. Feenstra",
-      "status": "<em>Journal of International Economics</em> 150, 2024",
-      "journal": "Journal of International Economics", "volume": "150", "date": "2024",
+      "status": "<em>Journal of International Economics</em> 150, 2024, 103820",
+      "journal": "Journal of International Economics", "volume": "150", "pages": "103820", "date": "2024",
+      "doi": "10.1016/j.jinteco.2023.103820",
       "pdf": "LOCAL/small-open-economy-product-differentiation.pdf",
       "absFrom": "working_papers/foundations_of_a_small_open_economy.html",
       "bib": "citations/cf2022.bib.zip",
@@ -79,6 +80,7 @@
       "with": "Fernando Parro",
       "status": "<em>Annual Review of Economics</em> 15, 2023, 513–547",
       "journal": "Annual Review of Economics", "volume": "15", "pages": "513-547", "date": "2023",
+      "doi": "10.1146/annurev-economics-082222-082019",
       "pdf": "LOCAL/lessons-us-china-trade-relations.pdf",
       "absFrom": "published_and_forthcoming/lessons_from_us_chine_trade_relations.html",
       "bib": "citations/cp2022.bib.zip",
@@ -93,8 +95,9 @@
       "title": "A Second-best Argument for Low Optimal Tariffs on Intermediate Inputs",
       "authors": ["Lorenzo Caliendo", "Robert C. Feenstra", "John Romalis", "Alan M. Taylor"],
       "with": "Robert C. Feenstra, John Romalis and Alan M. Taylor",
-      "status": "<em>Journal of International Economics</em> 145, 2023",
-      "journal": "Journal of International Economics", "volume": "145", "date": "2023",
+      "status": "<em>Journal of International Economics</em> 145, 2023, 103824",
+      "journal": "Journal of International Economics", "volume": "145", "pages": "103824", "date": "2023",
+      "doi": "10.1016/j.jinteco.2023.103824",
       "pdf": "LOCAL/second-best-low-optimal-tariffs.pdf",
       "absFrom": "working_papers/a_second_best_argument_for_low_optimal_tariffs.html",
       "bib": "citations/cfrt2021.bib.zip",
@@ -103,12 +106,13 @@
         { "date": "January 2021", "text": "CEPR Discussion Paper 15697" }
       ] },
 
-    { "slug": "tariff-reductions-heterogeneous-firms-welfare", "theme": "policy", "also": ["firms"], "year": 2023,
+    { "slug": "tariff-reductions-heterogeneous-firms-welfare", "theme": "policy", "year": 2023,
       "title": "Tariff Reductions, Heterogeneous Firms, and Welfare: Theory and Evidence for 1990–2010",
       "authors": ["Lorenzo Caliendo", "Robert C. Feenstra", "John Romalis", "Alan M. Taylor"],
       "with": "Robert C. Feenstra, John Romalis and Alan M. Taylor",
       "status": "<em>IMF Economic Review</em> 71(4), 2023, 817–851",
       "journal": "IMF Economic Review", "volume": "71", "issue": "4", "pages": "817-851", "date": "2023",
+      "doi": "10.1057/s41308-022-00194-4",
       "pdf": "LOCAL/tariff-reductions-heterogeneous-firms-welfare.pdf",
       "absFrom": "working_papers/tariff_reductions_entry_and_welfare.html",
       "bib": "citations/cfrt2017.bib.zip",
@@ -128,6 +132,7 @@
       "with": "Fernando Parro",
       "status": "<em>Handbook of International Economics</em>, Volume 5, 2022, 219–295",
       "journal": "Handbook of International Economics", "volume": "5", "pages": "219-295", "date": "2022",
+      "doi": "10.1016/bs.hesint.2022.02.004",
       "pdf": "LOCAL/trade-policy.pdf",
       "absFrom": "published_and_forthcoming/trade_policy.html",
       "bib": "citations/cp2021.bib.zip",
@@ -144,13 +149,14 @@
       "with": "Fernando Parro",
       "status": "<em>The Review of Economic Studies</em> 82(1), 2015, 1–44",
       "journal": "Review of Economic Studies", "volume": "82", "issue": "1", "pages": "1-44", "date": "2015",
+      "doi": "10.1093/restud/rdu035",
       "pdf": "LOCAL/estimates-trade-welfare-effects-nafta.pdf",
       "absFrom": "published_and_forthcoming/estimates_of_the_trade_and_welfare_effects_of_nafta.html",
       "bib": "citations/cp2015.bib.zip",
       "versions": [
         { "date": "8 July 2009", "text": "circulated as “Gains from Trade: A Model for Counterfactual Trade Policy Analysis”, University of Chicago. Presented at the Jornadas Anuales de Economía and archived by the Banco Central del Uruguay. Contains the MERCOSUR application and an ex ante evaluation of NAFTA", "url": "https://www.bcu.gub.uy/Comunicaciones/Jornadas%20de%20Economa/iees03j3071009.pdf" },
         { "date": "November 2009", "text": "first draft under the present title" },
-        { "date": "2010", "text": "included in <em>Essays on International Trade, Macroeconomics and Development</em>, PhD dissertation, University of Chicago", "url": "https://www.proquest.com/docview/594646565" },
+        { "date": "2010", "text": "included in <em>Essays on International Trade, Macroeconomics and Development</em>, PhD dissertation, University of Chicago" },
         { "date": "2012", "text": "NBER Working Paper 18508", "url": "https://www.nber.org/papers/w18508" },
         { "date": "2015", "text": "<em>The Review of Economic Studies</em> 82(1), 1–44" }
       ],
@@ -160,20 +166,20 @@
       "media": [
         { "t": "Washington Post", "u": "https://www.washingtonpost.com/news/wonk/wp/2012/11/12/study-nafta-raised-pay-here-and-abroad/" },
         { "t": "Bloomberg", "u": "https://www.bloomberg.com/view/articles/2016-12-07/mexico-and-china-are-very-different-trading-partners" },
-        { "t": "PolitiFact", "u": "http://www.politifact.com/truth-o-meter/statements/2016/mar/07/bernie-s/sanders-overshoots-nafta-job-losses/" },
+        { "t": "PolitiFact", "u": "https://politifact.com/factchecks/2016/mar/07/bernie-s/sanders-overshoots-nafta-job-losses/" },
         { "t": "Los Angeles Times", "u": "http://www.latimes.com/business/hiltzik/la-fi-hiltzik-nafta-politics-20170130-story.html" },
         { "t": "Star Tribune", "u": "http://www.startribune.com/counterpoint-understanding-nafta-s-most-valuable-lessons/286026541/" },
-        { "t": "The Huffington Post", "u": "http://www.huffingtonpost.com/2012/11/12/nafta-wages-pay-united-states-mexico-canada_n_2118378.html" },
-        { "t": "TD Economics", "u": "https://www.td.com/document/PDF/economics/special/Nafta2016.pdf" },
+        { "t": "The Huffington Post", "u": "https://www.huffpost.com/entry/nafta-wages-pay-united-states-mexico-canada_n_2118378" },
         { "t": "Journalist’s Resource", "u": "https://journalistsresource.org/studies/international/globalization/nafta-jobs-wages-reviewing-research" }
       ] },
 
     { "slug": "changing-partners-mercosur", "theme": "policy", "year": 2010,
-      "title": "Changing Partners on a Trading Bloc: The MERCOSUR Case",
+      "title": "Welfare Gains from Changing Partners in a Trade Bloc: The Case of MERCOSUR",
       "authors": ["Lorenzo Caliendo", "Fernando Parro"],
       "with": "Fernando Parro",
       "status": "In H. Beladi and E. K. Choi (eds.), <em>New Developments in Computable General Equilibrium Analysis for Trade Policy</em>, Frontiers of Economics and Globalization 7, Emerald, 2010, 41–60",
       "journal": "Frontiers of Economics and Globalization", "volume": "7", "pages": "41-60", "date": "2010",
+      "doi": "10.1108/S1574-8715(2010)0000007006",
       "pdf": "LOCAL/changing-partners-mercosur.pdf",
       "absFrom": "published_and_forthcoming/changing_partners_on_a_trading_block.html",
       "bib": "citations/cp2010.bib.zip",
@@ -182,7 +188,7 @@
         { "date": "2010", "text": "Emerald Group Publishing" }
       ],
       "extras": [
-        { "label": "Publisher page", "url": "https://www.emerald.com/insight/content/doi/10.1108/S1574-8715(2010)0000007006/full/html" }
+        { "label": "Publisher page", "url": "https://doi.org/10.1108/S1574-8715(2010)0000007006" }
       ] },
 
     { "slug": "trade-and-labor-market-dynamics", "theme": "labor", "also": ["policy", "spatial"], "catTheme": "spatial", "year": 2019,
@@ -191,6 +197,7 @@
       "with": "Maximiliano Dvorkin and Fernando Parro",
       "status": "<em>Econometrica</em> 87(3), 2019, 741–835",
       "journal": "Econometrica", "volume": "87", "issue": "3", "pages": "741-835", "date": "2019",
+      "doi": "10.3982/ECTA13758",
       "pdf": "LOCAL/trade-and-labor-market-dynamics.pdf",
       "absFrom": "published_and_forthcoming/trade_and_labor_market_dynamics.html",
       "bib": "citations/cdp2019.bib.zip",
@@ -244,6 +251,7 @@
       "with": "Fernando Parro, Esteban Rossi-Hansberg and Pierre-Daniel Sarte",
       "status": "<em>The Review of Economic Studies</em> 85(4), 2018, 2042–2096",
       "journal": "Review of Economic Studies", "volume": "85", "issue": "4", "pages": "2042-2096", "date": "2018",
+      "doi": "10.1093/restud/rdx082",
       "pdf": "LOCAL/regional-and-sectoral-productivity-changes.pdf",
       "absFrom": "published_and_forthcoming/the_impact_of_regional_and_sectoral_productivity_changes_on_the_us_economy.html",
       "bib": "citations/cprs2018.bib.zip",
@@ -266,6 +274,7 @@
       "with": "Luca David Opromolla, Fernando Parro and Alessandro Sforza",
       "status": "<em>AEA Papers and Proceedings</em> 113, 2023, 577–584",
       "journal": "AEA Papers and Proceedings", "volume": "113", "pages": "577-584", "date": "2023",
+      "doi": "10.1257/pandp.20231077",
       "pdf": "https://www.nber.org/papers/w30879",
       "abstract": "European countries experienced a large increase in labor supply due to the influx of Ukrainian refugees after the 2022 Russia invasion. We study its dynamic effects in a spatial model with forward-looking households of different skills, trade, and endogenous capital accumulation. We find that real GDP increases in Europe in the long term, with large distributional effects across countries and skill groups. In the short run, an increase in the supply of labor strains the use of capital structures that takes time to build. Over time, countries that build capital structures increase output, resulting in potential long run benefits.",
       "versions": [
@@ -274,6 +283,7 @@
         { "date": "2023", "text": "CEPR Discussion Paper 17854" }
       ],
       "extras": [
+        { "label": "Publisher page", "url": "https://doi.org/10.1257/pandp.20231077" },
         { "label": "Replication package", "url": "https://www.openicpsr.org/openicpsr/project/191702/view" }
       ] },
 
@@ -283,6 +293,7 @@
       "with": "Luca David Opromolla, Fernando Parro and Alessandro Sforza",
       "status": "<em>Journal of Political Economy</em> 129(12), 2021, 3491–3545",
       "journal": "Journal of Political Economy", "volume": "129", "issue": "12", "pages": "3491-3545", "date": "2021",
+      "doi": "10.1086/716560",
       "pdf": "LOCAL/goods-and-factor-market-integration.pdf",
       "absFrom": "published_and_forthcoming/good_and_factor_market_integration.html",
       "bib": "citations/cops2020.bib.zip",
@@ -301,7 +312,8 @@
       "with": "Giordano Mion, Luca David Opromolla and Esteban Rossi-Hansberg",
       "status": "<em>Journal of Political Economy</em> 128(11), 2020, 4211–4257",
       "journal": "Journal of Political Economy", "volume": "128", "issue": "11", "pages": "4211-4257", "date": "2020",
-      "pdf": "https://www.journals.uchicago.edu/doi/pdf/10.1086/710533",
+      "doi": "10.1086/710533",
+      "pdf": "https://www.nber.org/papers/w21811",
       "absFrom": "published_and_forthcoming/productivity_and_organization_in_portuguese_firms.html",
       "bib": "citations/cmor2020.bib.zip",
       "versions": [
@@ -313,6 +325,7 @@
         { "date": "2020", "text": "<em>Journal of Political Economy</em> 128(11), 4211–4257" }
       ],
       "extras": [
+        { "label": "Publisher page", "url": "https://doi.org/10.1086/710533" },
         { "label": "Supplemental material", "url": "https://www.journals.uchicago.edu/doi/suppl/10.1086/710533" }
       ] },
 
@@ -320,8 +333,9 @@
       "title": "Exporting and Organizational Change",
       "authors": ["Lorenzo Caliendo", "Ferdinando Monte", "Esteban Rossi-Hansberg"],
       "with": "Ferdinando Monte and Esteban Rossi-Hansberg",
-      "status": "In L. Y. Ing and M. Yu (eds.), <em>World Trade Evolution: Growth, Productivity and Employment</em>, Routledge, 2018",
-      "date": "2018",
+      "status": "In L. Y. Ing and M. Yu (eds.), <em>World Trade Evolution: Growth, Productivity and Employment</em>, Routledge, 2018, 303–332",
+      "journal": "World Trade Evolution", "pages": "303-332", "date": "2018",
+      "doi": "10.4324/9781351061544-9",
       "pdf": "LOCAL/exporting-and-organizational-change.pdf",
       "absFrom": "published_and_forthcoming/exporting_and_organizational_trade.html",
       "absLabel": "Introduction",
@@ -337,6 +351,7 @@
       "with": "Ferdinando Monte and Esteban Rossi-Hansberg",
       "status": "<em>Journal of Political Economy</em> 123(4), 2015, 809–852",
       "journal": "Journal of Political Economy", "volume": "123", "issue": "4", "pages": "809-852", "date": "2015",
+      "doi": "10.1086/681641",
       "pdf": "LOCAL/anatomy-of-french-production-hierarchies.pdf",
       "absFrom": "published_and_forthcoming/the_anatomy_of_french_production_hierarchies.html",
       "bib": "citations/cmr2015.bib.zip",
@@ -356,6 +371,7 @@
       "with": "Esteban Rossi-Hansberg",
       "status": "<em>The Quarterly Journal of Economics</em> 127(3), 2012, 1393–1467",
       "journal": "Quarterly Journal of Economics", "volume": "127", "issue": "3", "pages": "1393-1467", "date": "2012",
+      "doi": "10.1093/qje/qjs016",
       "pdf": "LOCAL/impact-of-trade-on-organization-and-productivity.pdf",
       "absFrom": "published_and_forthcoming/the_impact_of_trade_on_organization_and_productivity.html",
       "bib": "citations/cr2012.bib.zip",
@@ -374,6 +390,7 @@
       "with": "Fernando Parro and Aleh Tsyvinski",
       "status": "<em>American Economic Journal: Macroeconomics</em> 14(4), 2022, 274–308",
       "journal": "American Economic Journal: Macroeconomics", "volume": "14", "issue": "4", "pages": "274-308", "date": "2022",
+      "doi": "10.1257/mac.20190410",
       "pdf": "LOCAL/distortions-structure-world-economy.pdf",
       "absFrom": "published_and_forthcoming/distortions_and_structures_of_the_world_economy.html",
       "bib": "citations/cpt2018.bib.zip",
@@ -387,7 +404,8 @@
       "authors": ["Lorenzo Caliendo"],
       "status": "<em>Journal of Monetary Economics</em> 133, 2023, 73–76",
       "journal": "Journal of Monetary Economics", "volume": "133", "pages": "73-76", "date": "2023",
-      "pdf": "https://www.sciencedirect.com/science/article/abs/pii/S0304393222001350",
+      "doi": "10.1016/j.jmoneco.2022.11.002",
+      "pdf": "https://doi.org/10.1016/j.jmoneco.2022.11.002", "pdfLabel": "Publisher page",
       "versions": [] },
 
     { "slug": "dynamics-heckscher-ohlin-theory", "theme": "growth", "year": 2010,
