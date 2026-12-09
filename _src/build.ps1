@@ -94,24 +94,6 @@ $pressSection = @'
 </ul></div></section>
 '@
 
-# A short biography for the front page. The questions are the point: each one links
-# to the paper that answers it, and carries where that paper appeared.
-$aboutSection = @'
-<section id="about"><div class="wrap"><h2>About</h2>
-<p class="intro">Lorenzo Caliendo works on international trade and migration policy: what a policy change does to an economy as a whole, and who gains and loses while it adjusts. The research builds quantitative general equilibrium models, disciplined by data on trade, production and employment, that can evaluate a policy before it is adopted and follow the adjustment afterwards.</p>
-<p class="intro">Questions the research answers:</p>
-<ul class="mat">
-<li><a href="papers/estimates-trade-welfare-effects-nafta.html">Who gained and who lost from NAFTA, and by how much?</a> &middot; <em>The Review of Economic Studies</em>, 2015</li>
-<li><a href="papers/tariffs-and-trade-deficits.html">Do higher tariffs shrink a trade deficit, and what do they do to prices and real consumption at home?</a> &middot; Revise and resubmit, <em>American Economic Review</em></li>
-<li><a href="papers/trade-and-labor-market-dynamics.html">After the surge of imports from China, how did workers move between industries and regions, and how long did the adjustment take?</a> &middot; <em>Econometrica</em>, 2019</li>
-<li><a href="papers/goods-and-factor-market-integration.html">What happens to a host economy when workers are free to move across borders?</a> &middot; <em>Journal of Political Economy</em>, 2021</li>
-<li><a href="papers/voluntary-emission-restraints.html">Can trade policy help a developing country meet its emissions targets?</a> &middot; NBER Working Paper 32459, 2024</li>
-<li><a href="papers/impact-of-trade-on-organization-and-productivity.html">Does foreign competition change how firms organize themselves, and what they pay?</a> &middot; <em>The Quarterly Journal of Economics</em>, 2012</li>
-</ul>
-<p class="intro">The framework developed with Fernando Parro for the first of these is used outside the academy to evaluate tariffs: the IMF&rsquo;s World Economic Outlook, the United States International Trade Commission and the Bank of Canada have each built tariff assessments on it.</p>
-<p class="intro">He is a Research Associate at the National Bureau of Economic Research, a member of the research staff at the Cowles Foundation for Research in Economics, and affiliated faculty at the Jackson School of Global Affairs, where he served as its inaugural Deputy Dean. He is an Associate Editor at <em>Econometrica</em>, the <em>Journal of the European Economic Association</em> and the <em>Journal of International Economics</em>.</p>
-</div></section>
-'@
 
 $footer = '<footer><div class="wrap">PhD, University of Chicago, 2010<br>Last updated December 2026</div></footer>'
 
@@ -295,7 +277,6 @@ $ix = New-Object System.Text.StringBuilder
 [void]$ix.AppendLine('</head><body>')
 [void]$ix.AppendLine($masthead)
 [void]$ix.AppendLine('<main>')
-[void]$ix.AppendLine($aboutSection)
 [void]$ix.AppendLine('<section><div class="wrap"><h2>Research</h2>')
 [void]$ix.AppendLine((Get-Toggle 'cat'))
 [void]$ix.AppendLine('<p class="intro">Each paper has its own page giving the abstract, the replication materials, and the full sequence of versions with dates.</p>')

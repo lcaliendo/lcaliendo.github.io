@@ -95,10 +95,6 @@ footer{padding-block:1.9rem 3.5rem;border-top:1px solid var(--rule);color:var(--
   .abstract p{text-align:left}
 }
 
-/* about: the question list needs air above and below */
-#about ul.mat{margin:1.1rem 0 1.3rem}
-#about ul.mat li{padding:.6rem 0}
-
 /* topic sub-headings inside a category section */
 h3.sub{font-family:var(--text);font-size:1.02rem;font-weight:600;color:var(--fg);
   margin:1.9rem 0 .9rem;padding-bottom:.32rem;border-bottom:1px solid var(--rule)}
