@@ -65,7 +65,7 @@ $masthead = @'
 <a href="https://www.nber.org/people/lorenzo_caliendo">NBER</a>
 </p>
 <p class="addr">Yale School of Management, Office 2504<br>165 Whitney Avenue, New Haven, CT 06511-3729<br>lorenzo.caliendo@yale.edu &middot; +1 203 432 4069</p>
-<p class="links"><a href="https://www.dropbox.com/scl/fi/nr0jp83o5yivq0fkw32i7/CVLC-2026.pdf?rlkey=0ys9rcrb6wkuogtsq9upqr4bx&amp;dl=0">Curriculum vitae</a></p>
+<p class="links"><a href="files/caliendo-cv.pdf">Curriculum vitae</a></p>
 </div></header>
 '@
 
